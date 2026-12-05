@@ -1,10 +1,20 @@
 # Salut, je suis Abdelali Oukarri 👋
 
-\<p align="center">   \<b>Full Stack Developer | .NET | Angular | React | Node.js\</b>\<br/>   Casablanca, Maroc 🇲🇦 \</p>
+<p align="center">
+  <b>Full Stack Developer | .NET | Angular | React | Node.js</b><br/>
+  Casablanca, Maroc 🇲🇦
+</p>
 
-\<p align="center">   Je développe des applications web modernes, sécurisées et évolutives.\<br/>   Passionné par le développement Full Stack, l'architecture logicielle et la cybersécurité. \</p>
+<p align="center">
+  Je développe des applications web modernes, sécurisées et évolutives.<br/>
+  Passionné par le développement Full Stack, l'architecture logicielle et la cybersécurité.
+</p>
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/abdelali-oukarri-07a505202/](https://www.linkedin.com/in/abdelali-oukarri-07a505202/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Abdelali_Oukarri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Abdelali_Oukarri-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:oukarriabdelali\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/Abdelali-1](https://github.com/Abdelali-1)">     \<img src="[https://img.shields.io/badge/GitHub-Abdelali--1-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Abdelali--1-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdelali-oukarri-07a505202/"><img src="https://img.shields.io/badge/LinkedIn-Abdelali_Oukarri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:oukarriabdelali@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/Abdelali-1"><img src="https://img.shields.io/badge/GitHub-Abdelali--1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
 
 ---
 
@@ -22,7 +32,9 @@
 
 ## 🛠️ Technologies & Outils
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=cs,dotnet,blazor,angular,react,js,ts,nodejs,express,nestjs,php,laravel,postgres,mysql,mongodb,docker,git,github,vite&theme=light](https://skillicons.dev/icons?i=cs,dotnet,blazor,angular,react,js,ts,nodejs,express,nestjs,php,laravel,postgres,mysql,mongodb,docker,git,github,vite\&theme=light)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,blazor,angular,react,js,ts,nodejs,express,nestjs,php,laravel,postgres,mysql,mongodb,docker,git,github,vite&theme=light" alt="Technologies"/>
+</p>
 
 | Domaine             | Technologies                                                |
 | ------------------- | ----------------------------------------------------------- |
@@ -75,25 +87,25 @@ Plateforme de participation à des campagnes de jeux-concours et de récompenses
 
 ## 📊 Statistiques GitHub
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Abdelali-1&show_icons=true&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api?username=Abdelali-1\&show_icons=true\&hide_border=true\&theme=default)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Abdelali-1&layout=compact&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=Abdelali-1\&layout=compact\&hide_border=true\&theme=default)" />
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdelali-1&show_icons=true&hide_border=true&theme=default" alt="Statistiques GitHub"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdelali-1&layout=compact&hide_border=true&theme=default" alt="Langages"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Abdelali-1&theme=default&hide_border=true](https://streak-stats.demolab.com?user=Abdelali-1\&theme=default\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Abdelali-1&theme=default&hide_border=true" alt="Streak"/>
+</p>
 
 ## 📫 Me contacter
 
 Je suis ouvert aux nouvelles opportunités, collaborations et projets intéressants.
 
-- 💼 LinkedIn : [https://www.linkedin.com/in/abdelali-oukarri-07a505202/](https://www.linkedin.com/in/abdelali-oukarri-07a505202/)
-- 📧 Email : [oukarriabdelali@gmail.com](mailto\:oukarriabdelali@gmail.com)
-- 💻 GitHub : [https://github.com/Abdelali-1](https://github.com/Abdelali-1)
+- 💼 LinkedIn : [abdelali-oukarri](https://www.linkedin.com/in/abdelali-oukarri-07a505202/)
+- 📧 Email : [oukarriabdelali@gmail.com](mailto:oukarriabdelali@gmail.com)
+- 💻 GitHub : [Abdelali-1](https://github.com/Abdelali-1)
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building, learning and improving every day. 🚀\</i>
-\</p>
+<p align="center">
+  <i>Building, learning and improving every day. 🚀</i>
+</p>
